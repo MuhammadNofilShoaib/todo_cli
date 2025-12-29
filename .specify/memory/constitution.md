@@ -1,55 +1,43 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- 
+Sync Impact Report:
+- Version change: N/A (initial) → 1.0.0
+- Added principles: I. Spec-Driven Development, II. Agentic Dev Stack Workflow, III. Python 3.13+ Best Practices, IV. In-Memory Console Application, V. Functional Completeness, VI. Architectural Principles
+- Added sections: Additional Constraints, Development Workflow
+- Templates requiring updates: ✅ plan-template.md, ✅ spec-template.md, ✅ tasks-template.md, ✅ constitution command file
+- Follow-up TODOs: None
+-->
+# Todo Application Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development
+No code shall be written without a complete specification first. All implementation must strictly follow the active specification. Specifications must be clear, testable, and unambiguous.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Agentic Dev Stack Workflow
+All development follows the Agentic Dev Stack workflow with autonomous agents handling implementation tasks. The human user provides requirements and specifications, while AI agents execute the implementation.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Python 3.13+ Best Practices
+All code must follow Python 3.13+ best practices. Clean code, readability, and maintainability are mandatory. Code must be readable, modular, and consistently named.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. In-Memory Console Application
+Application must be an in-memory Python console application with no databases, file storage, or external frameworks. Tasks exist only during runtime. User interface must be terminal-based (text input/output only).
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Functional Completeness
+Application must support all required features: Add Task, View Task List, Update Task, Delete Task, and Mark Task as Complete. Each function must have a single responsibility.
 
-### [PRINCIPLE_6_NAME]
+### VI. Architectural Principles
+Follow separation of concerns with a clean project structure: Models for data representation, Services for business logic, CLI layer for user interaction. Avoid tightly coupled logic.
 
+## Additional Constraints
 
-[PRINCIPLE__DESCRIPTION]
+No databases, no file storage, no external frameworks. Tasks exist only during runtime. No manual coding by the human user is allowed. All code must be generated through AI execution.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Specifications MUST be written before any implementation. All specification versions must be stored in the specs-history folder. Generate specifications before generating plans. Generate plans before generating tasks. Generate tasks before generating implementation.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+All development must follow spec-driven development using Spec-Kit Plus. No code shall be written unless specifications, plans, and tasks are completed in order. If any instruction violates this constitution, execution must stop immediately, the violation must be explained clearly, and a corrected instruction must be requested before proceeding.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-01-01 | **Last Amended**: 2025-12-29
